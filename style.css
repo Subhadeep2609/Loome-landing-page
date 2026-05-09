@@ -1,0 +1,407 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background-color: #f8f4f0;
+  padding-top:10px;
+}
+
+.leaf {
+  width: 450px;
+  aspect-ratio: 1;
+  position: absolute;
+  background: url("./leaf.png");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.8;
+  filter: blur(2px) grayscale(100%);
+}
+
+main{
+  display:flex;
+  flex-direction:column;
+}
+
+/* nav-section starts */
+nav {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+main nav .nav-left {
+  display: flex;
+  align-items: center;
+  gap: 200px;
+}
+
+main nav h1 {
+  font-family: "Cormorant Garamond", serif;
+  margin-left: 90px;
+  font-size: 48px;
+  font-weight: 300;
+}
+
+main nav .navigations {
+  display: flex;
+  gap: 48px;
+}
+
+main nav .navigations a {
+  text-decoration: none;
+  color: #4b4947;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  padding: 10px;
+  position: relative;
+}
+
+main nav .navigations .shop::after{
+content: "";
+  position: absolute;
+
+  width: 22px;
+  height: 2px;
+
+  background: #7a8163;
+
+  left: 50%;
+  transform: translateX(-50%);
+
+  bottom: -8px;
+
+  border-radius: 20px;
+
+  opacity: 1;
+  transition: 0.3s ease;
+}
+
+
+
+
+main nav .nav-right{
+    display:flex;
+    align-items:center;
+    gap:28px;
+    position:relative;
+    font-size:30px;
+}
+
+main nav .nav-right .two{
+    position:absolute;
+    top:10px;
+    left:16px;
+    background: #7a8163;
+    color:#fff;
+    font-size:12px;
+    text-align:center;
+  width:15px;
+    height:15px;
+    border-radius:10px;
+}
+
+.ri-menu-line{
+    color:#7a8163;
+}
+/* nav-section ends */
+
+/* .hero-section begins */
+
+.hero{
+  display:grid;
+  grid-template-columns: 0.7fr 1.3fr ;
+  grid-template-rows:550px;
+
+}
+
+
+
+.hero-image{
+  width:500px;
+  aspect-ratio:1;
+  border-radius:10px;
+}
+
+
+.small-images{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.small-images img{
+  width:90px;
+  aspect-ratio:1;
+  border-radius:10px;
+}
+
+.small-images .image-selected{
+  padding:2px;
+  border:2px solid #7a8163;
+}
+
+
+.hero-left{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    padding-left:170px;
+    padding-top:50px;
+    max-width:600px;
+}
+
+.hero-left .new-collection {
+  color:#7a8163;
+  font-size:12px;
+   font-family: "Poppins", sans-serif;
+   letter-spacing:1px;
+}
+
+.hero-left .new-collection span{
+  font-size:30px;
+  margin-right:20px;
+}
+
+.hero-left h2{
+  font-size:120px;
+  font-family: "Cormorant Garamond", serif;
+  font-weight:500;
+  line-height:0.8;
+  position:relative;
+  margin-bottom:20px;
+  width:400px;
+}
+
+.hero-left h2::before{
+  content:"";
+  position:absolute;
+  width:60px;
+  height:2px;
+   background: #7a8163;
+   bottom:-10%;
+}
+
+.hero-left p{
+  color:#63615D;
+  font-family: "Poppins", sans-serif;
+  font-size:12px;
+  width:255px;
+}
+
+.hero-left .colors{
+  display:flex;
+  gap:20px;
+  align-items:center;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero-left .colors .color-pallete-1{
+  width:20px;
+  aspect-ratio:1;
+  background-color:#7B816A;
+  border-radius:50%;
+}
+.hero-left .colors .color-pallete-2{
+  width:20px;
+  aspect-ratio:1;
+  background-color:#E4DCD3;
+  border-radius:50%;
+}
+.hero-left .colors .color-pallete-3{
+  width:20px;
+  aspect-ratio:1;
+  background-color:#E1A7A6;
+  border-radius:50%;
+}
+
+.hero-left .details{
+  font-family: "Poppins", sans-serif;
+  position:relative;
+}
+
+.hero-left .details::after{
+  content:"";
+  position:absolute;
+  width:20px;
+  height:2px;
+  background: #7a8163;
+  bottom:10px;
+  left:19%;
+}
+
+.hero-right{
+  display:flex;
+  align-items:center;
+  padding-left:50px;
+}
+
+.hero-right>h2{
+  transform:rotate(-90deg);
+  font-weight:300;
+  font-family: "Poppins", sans-serif;
+  position:relative;
+  top:10%;
+  right:-5%;
+}
+
+.hero-right>h2::after{
+    content: "";
+  position: absolute;
+
+  width: 60px;
+  height: 2px;
+
+  background: #7a8163;
+
+  bottom:10px;
+  left:-65px;
+
+  border-radius: 20px;
+  transition: 0.3s ease;
+}
+
+.hero-images{
+  display:flex;
+  gap:50px;
+  align-items:center;
+}
+
+.price{
+  position:absolute;
+  background:white;
+  color:#302E2E;
+  top:18%;
+  left:53%;
+  padding:10px 20px;
+  border-radius:13px;
+}
+
+.price p {
+    font-size:16px;
+    font-weight:600;
+    
+}
+
+.ratings{
+  background-color:#fff;
+  position:absolute;
+  top:18%;
+  right:18%;
+}
+
+.ratings{
+  font-size:13px;
+  padding:10px;
+  border-radius:13px;
+  font-family: "Poppins", sans-serif;
+  font-weight:400;
+}
+
+.ri-star-fill{
+  font-size:12px;
+  color:#7a8163;
+}
+
+.add-to-bag{
+  background-color:#7a8163;
+  color:#fff;
+  position:absolute;
+  width:150px;
+  aspect-ratio:1;
+  border-radius:50%;
+  display:flex; 
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  font-family: "Poppins", sans-serif;
+  gap:5px;
+  right:15%;
+  bottom:20%;
+}
+
+.add-to-bag .ri-shopping-bag-fill{
+  font-size:26px;
+}
+
+.add-to-bag .atb{
+  font-size:13px;
+}
+
+/* .hero-section ends */
+
+/* .footer-section starts */
+.footer {
+  display:flex;
+  width:90%;
+  margin:auto;
+  align-items:center;
+  gap:22%;
+  padding-left:80px;
+  font-family: "Poppins", sans-serif;
+  font-size:12px;
+}
+
+.footer .features{
+  display:flex;
+  gap:20px;
+}
+
+.footer .features .feature{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:20px;
+  position:relative;
+}
+
+
+.footer .features .one,.two.feature {
+  border-right:2px solid  #7a8163;
+}
+
+
+.footer .features .feature p{
+  width:80px;
+  margin-left:30px;
+}
+
+.footer .features .feature .feature-icon{
+  background-color:#E5E2D8;
+  width:40px;
+  height:40px;
+  font-size:20px;
+  border-radius:50%;
+  padding:10px;
+}
+
+.footer .shipping{
+  display:flex;
+  gap:20px;
+  border-radius:10px;
+  box-shadow: 3px 5px 4px 5px rgba(0,0,0,0.2);
+  padding:20px ;
+}
+
+.footer .shipping .first,.second{
+  border-right:2px solid  #7a8163;
+  padding-right:30px;
+}
+
+
+.footer i{
+  color: #7a8163;
+  font-size:26px;
+}
+
+.footer .shipping .policy span{
+  font-size:12px;
+}
+/* .footer-section ends */
